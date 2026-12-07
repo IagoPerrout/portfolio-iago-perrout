@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Iago Perrout, gestor de tráfego pago.">
+    <meta name="author" content="Iago Perrout">
+    <title>Iago Perrout | Portfólio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Fraunces:wght@500;600&display=swap">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="topo">
+        <div class="container topo-conteudo">
+            <a href="#inicio" class="marca">Iago Perrout</a>
+
+            <nav class="menu">
+                <a href="#sobre-mim">Sobre mim</a>
+                <a href="#funil">O funil</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#processo">Como eu trabalho</a>
+                <a href="#contato">Contato</a>
+                <a href="#projeto">O projeto</a>
+                <button type="button" id="botao-tema" class="botao-tema" aria-label="Alternar tema claro e escuro">🌙 Escuro</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="destaque">
+            <div class="container">
+
+                <div id="boas-vindas"></div>
+
+                <p class="etiqueta">Gestor de tráfego pago</p>
+                <h1>Anúncio que traz cliente, não só clique.</h1>
+                <h2>
+                    Eu cuido das campanhas no Meta Ads e acompanho o funil inteiro,
+                    do anúncio até a venda, pra sua empresa vender mais pela internet.
+                </h2>
+                <div class="destaque-botoes">
+                    <a href="#servicos" class="botao">Ver serviços</a>
+                    <a href="#contato" class="botao botao-contorno">Falar comigo</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="apresentacao" class="secao">
+            <div class="container">
+                <h2 class="titulo-secao">Apresentação do projeto</h2>
+                <p>
+                    Esse é o meu portfólio. Começou só com HTML5, depois ganhou o visual em CSS
+                    e agora ficou interativo com JavaScript. Tem mensagem de boas-vindas, tema
+                    claro e escuro e um formulário de contato que confere os dados antes de enviar.
+                </p>
+            </div>
+        </section>
+
+        <section id="sobre-mim" class="secao secao-clara">
+            <div class="container">
+                <h2 class="titulo-secao">Sobre mim</h2>
+                <div class="colunas">
+                    <p>
+                        Trabalho com anúncio pago, principalmente
+                        <a href="https://www.facebook.com/business/ads" target="_blank" rel="noopener noreferrer">Meta Ads</a>
+                        (Facebook e Instagram).
+                        No dia a dia é subir campanha, acompanhar número todo dia e mexer no que
+                        precisa, pausar criativo que ficou caro, aumentar/diminuir verba entre
+                        campanhas, testar público novo...
+                    </p>
+                    <p>
+                        Atendo empresas de educação, saúde e infoproduto. Em paralelo faço Ciência
+                        da Computação na UVA, e isso ajuda mais do que parece. Na verdade, boa parte
+                        do meu trabalho hoje é técnica, página, formulário, pixel, evento, dado
+                        chegando certo no lugar certo.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="funil" class="secao">
+            <div class="container funil">
+                <figure class="funil-imagem">
+                    <img src="imagens/funil-trafego.png" alt="Funil de tráfego pago com quatro etapas, impressões, cliques, leads e vendas" width="600">
+                    <figcaption>Cada etapa perde gente. Meu trabalho é fazer perder menos.</figcaption>
+                </figure>
+                <div class="funil-texto">
+                    <h2 class="titulo-secao">O funil</h2>
+                    <p>
+                        Olhar uma etapa só engana. Um anúncio pode ter clique barato e não trazer
+                        ninguém que compra. Por isso eu acompanho o funil inteiro, do anúncio até a venda.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="secao secao-escura">
+            <div class="container">
+                <h2 class="titulo-secao">Serviços</h2>
+                <ul id="lista-servicos" class="cartoes"></ul>
+            </div>
+        </section>
+
+        <section id="processo" class="secao">
+            <div class="container">
+                <h2 class="titulo-secao">Como eu trabalho</h2>
+                <ol class="etapas">
+                    <li>Entendo o que o cliente quer vender e pra quem.</li>
+                    <li>Monto as campanhas e os públicos no gerenciador de anúncios.</li>
+                    <li>Acompanho os números e ajusto toda semana.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="contato" class="secao secao-clara">
+            <div class="container contato">
+                <div class="contato-texto">
+                    <h2 class="titulo-secao">Contato</h2>
+                    <p>
+                        Quer conversar sobre as campanhas da sua empresa? Preenche seus dados.
+                        Digite o CEP e o endereço aparece sozinho.
+                    </p>
+                    <p class="nota">
+                        Este é um projeto de faculdade: o contato fica salvo só no seu navegador
+                        e não é enviado pra ninguém.
+                    </p>
+                </div>
+
+                <form id="form-contato" class="formulario" novalidate>
+                    <div class="campo">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome" autocomplete="name">
+                        <small class="erro" id="erro-nome"></small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="voce@email.com" autocomplete="email">
+                        <small class="erro" id="erro-email"></small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="cep">CEP</label>
+                        <div class="linha-cep">
+                            <input type="text" id="cep" name="cep" placeholder="00000-000" inputmode="numeric" maxlength="9">
+                            <button type="button" id="botao-cep" class="botao">Buscar CEP</button>
+                        </div>
+                        <small class="erro" id="erro-cep" aria-live="polite"></small>
+                    </div>
+
+                    <p id="carregando" class="carregando" role="status" hidden>
+                        <span class="giro" aria-hidden="true"></span> Consultando o ViaCEP...
+                    </p>
+
+                    <dl id="endereco" class="endereco" hidden>
+                        <div><dt>CEP</dt><dd id="end-cep"></dd></div>
+                        <div><dt>Logradouro</dt><dd id="end-logradouro"></dd></div>
+                        <div><dt>Bairro</dt><dd id="end-bairro"></dd></div>
+                        <div><dt>Cidade</dt><dd id="end-cidade"></dd></div>
+                        <div><dt>Estado</dt><dd id="end-estado"></dd></div>
+                    </dl>
+
+                    <div class="campo">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conta um pouco do seu negócio"></textarea>
+                        <small class="erro" id="erro-mensagem"></small>
+                    </div>
+
+                    <button type="submit" class="botao">Salvar contato</button>
+
+                    <p id="confirmacao" class="confirmacao" role="status" hidden></p>
+                </form>
+            </div>
+
+            <div class="container">
+                <div id="salvos" class="salvos" hidden>
+                    <h3>Contatos salvos neste navegador</h3>
+                    <div class="campo">
+                        <label for="filtro">Procurar por nome ou cidade</label>
+                        <input type="search" id="filtro" placeholder="Digite para filtrar">
+                    </div>
+                    <ul id="lista-salvos"></ul>
+                    <p id="sem-resultado" hidden>Nenhum contato com esse nome ou cidade.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projeto" class="secao">
+            <div class="container">
+                <h2 class="titulo-secao">Sobre o projeto</h2>
+                <div class="colunas">
+                    <div>
+                        <h3>Pra que serve</h3>
+                        <p>
+                            Apresentar meu trabalho como gestor de tráfego e receber o contato de quem
+                            tem interesse, já com a região da pessoa. Saber onde o negócio fica ajuda a
+                            pensar o público de um anúncio local.
+                        </p>
+                    </div>
+                    <div>
+                        <h3>Como funciona</h3>
+                        <p>
+                            A página é feita em HTML, CSS e JavaScript. O endereço vem da API pública
+                            ViaCEP, consultada com fetch(). Os contatos e o tema escolhido ficam
+                            guardados no localStorage do navegador.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>&copy; 2026 Iago Perrout. Projeto final de Aplicações na Internet.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

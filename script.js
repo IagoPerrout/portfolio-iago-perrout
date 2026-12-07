@@ -367,3 +367,22 @@ aplicarTema(lerSalvo("tema") || "claro");
 montarServicos();
 mostrarContatos();
 mostrarBoasVindas();
+
+const janelaVideo = document.getElementById("janela-video");
+const quadroVideo = janelaVideo.querySelector("iframe");
+
+function abrirVideo() {
+    quadroVideo.src = quadroVideo.dataset.src;
+    janelaVideo.showModal();
+}
+
+janelaVideo.addEventListener("close", function () {
+    quadroVideo.removeAttribute("src");
+});
+
+document.getElementById("abrir-video").addEventListener("click", abrirVideo);
+document.getElementById("fechar-video").addEventListener("click", function () {
+    janelaVideo.close();
+});
+
+abrirVideo();

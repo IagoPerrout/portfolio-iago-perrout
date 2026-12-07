@@ -694,3 +694,56 @@ body.tema-escuro .erro {
         flex-direction: column;
     }
 }
+
+.janela-video {
+    width: min(860px, 94vw);
+    border: none;
+    border-radius: var(--raio);
+    padding: 20px;
+    background-color: var(--fundo-claro);
+    color: var(--texto);
+}
+
+.janela-video::backdrop {
+    background-color: rgba(10, 14, 28, 0.75);
+}
+
+.janela-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.janela-topo h2 {
+    font-size: 1.3rem;
+    margin: 0;
+}
+
+.janela-video iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    margin-bottom: 8px;
+}
+
+.janela-video p {
+    margin: 0;
+}
+
+.botao-video {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 20;
+    font: 600 0.95rem var(--fonte-texto);
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .botao-video {
+        width: auto;
+        padding: 10px 16px;
+    }
+}

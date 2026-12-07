@@ -4,6 +4,8 @@ Projeto final da disciplina Aplicações na Internet (UVA, Ciência da Computaç
 
 Aplicação publicada: https://iagoperrout.github.io/portfolio-iago-perrout/
 
+Vídeo de demonstração: https://drive.google.com/file/d/1CC8xku0M8gwbVq5nbVhR5a9p8tF16kRv/view?usp=sharing
+
 ## Finalidade
 
 Apresentar meu trabalho como gestor de tráfego pago e registrar o contato de interessados com o endereço preenchido a partir do CEP.
